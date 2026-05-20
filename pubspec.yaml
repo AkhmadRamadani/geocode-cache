@@ -1,0 +1,35 @@
+name: geocode_cache
+description: >-
+  A Flutter package for caching geocoding and place search results locally
+  using Hive CE storage with Haversine distance matching. Minimizes API calls
+  by serving nearby coordinates from cache.
+version: 1.0.0
+homepage: https://github.com/akhmadramadani/geocode_cache
+repository: https://github.com/akhmadramadani/geocode_cache
+issue_tracker: https://github.com/akhmadramadani/geocode_cache/issues
+
+topics:
+  - geocoding
+  - cache
+  - location
+  - hive
+  - maps
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  geocoding: ^4.0.0
+  hive_ce: ^2.19.3
+  hive_ce_flutter: ^2.3.4
+  http: ^1.6.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  build_runner: ^2.4.0
+  hive_ce_generator: ^1.11.1
+  flutter_lints: ^3.0.0
